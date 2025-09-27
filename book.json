@@ -1,0 +1,98 @@
+{
+  "title": "Introduction to Artificial Intelligence",
+  "description": "A comprehensive guide to artificial intelligence fundamentals, applications, and implications",
+  "author": "Course Authors",
+  "language": "en",
+  "direction": "ltr",
+  
+  "links": {
+    "sidebar": {
+      "Course Website": "https://course-website.edu",
+      "Discussion Forum": "https://forum.course.edu",
+      "Resources": "https://resources.course.edu"
+    }
+  },
+
+  "plugins": [
+    "theme-default",
+    "search",
+    "sharing",
+    "fontsettings",
+    "highlight",
+    "livereload",
+    "lunr",
+    "quiz",
+    "exercises",
+    "mathjax",
+    "prism",
+    "github",
+    "edit-link",
+    "page-toc",
+    "anchors",
+    "copy-code-button",
+    "expandable-chapters"
+  ],
+
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    },
+    "search": {
+      "maxIndexSize": 1000000
+    },
+    "sharing": {
+      "facebook": false,
+      "twitter": true,
+      "google": false,
+      "linkedin": true,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": ["twitter", "linkedin", "google", "facebook"]
+    },
+    "fontsettings": {
+      "theme": "white",
+      "family": "sans",
+      "size": 2
+    },
+    "github": {
+      "url": "https://github.com/your-repo/intro-to-ai"
+    },
+    "edit-link": {
+      "base": "https://github.com/your-repo/intro-to-ai/edit/main",
+      "label": "Edit This Page"
+    },
+    "prism": {
+      "css": [
+        "prismjs/themes/prism-tomorrow.css"
+      ],
+      "lang": [
+        "python",
+        "javascript",
+        "bash",
+        "json",
+        "markdown"
+      ]
+    },
+    "mathjax": {
+      "forceSVG": false,
+      "version": "2.7.5"
+    }
+  },
+
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md",
+    "glossary": "resources/vocabulary.md",
+    "languages": "LANGS.md"
+  },
+
+  "variables": {
+    "courseName": "Introduction to AI",
+    "semester": "Fall 2025",
+    "instructor": "Dr. [Instructor Name]",
+    "university": "[University Name]"
+  },
+
+  "gitbook": ">=3.2.0"
+}

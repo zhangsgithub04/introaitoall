@@ -1,0 +1,49 @@
+{
+  "name": "intro-to-ai-gitbook",
+  "version": "1.0.0",
+  "description": "Introduction to Artificial Intelligence - GitBook",
+  "main": "README.md",
+  "scripts": {
+    "serve": "gitbook serve",
+    "build": "gitbook build",
+    "build:github": "gitbook build . docs",
+    "install": "gitbook install",
+    "pdf": "gitbook pdf . intro-to-ai.pdf",
+    "epub": "gitbook epub . intro-to-ai.epub",
+    "mobi": "gitbook mobi . intro-to-ai.mobi"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/intro-to-ai-gitbook.git"
+  },
+  "keywords": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "AI",
+    "education",
+    "textbook",
+    "computer science"
+  ],
+  "author": "Course Authors",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/your-username/intro-to-ai-gitbook/issues"
+  },
+  "homepage": "https://your-username.github.io/intro-to-ai-gitbook",
+  "devDependencies": {
+    "gitbook-cli": "^2.3.2"
+  },
+  "dependencies": {
+    "gitbook-plugin-anchors": "^0.7.1",
+    "gitbook-plugin-copy-code-button": "^0.1.1",
+    "gitbook-plugin-edit-link": "^2.0.2",
+    "gitbook-plugin-exercises": "^3.0.0",
+    "gitbook-plugin-expandable-chapters": "^0.2.0",
+    "gitbook-plugin-github": "^2.0.0",
+    "gitbook-plugin-mathjax": "^1.0.2",
+    "gitbook-plugin-page-toc": "^1.1.1",
+    "gitbook-plugin-prism": "^2.4.0",
+    "gitbook-plugin-quiz": "^1.3.0"
+  }
+}
